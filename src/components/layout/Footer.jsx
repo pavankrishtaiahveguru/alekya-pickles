@@ -39,7 +39,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#243e2b] text-[#fffdf7]">
+    <footer className="relative overflow-hidden bg-[#ff6bd5] text-[#fffdf7]">
       {/* Decorative Background */}
       <div className="pointer-events-none absolute -right-32 -top-32 h-[400px] w-[400px] rounded-full border border-white/5" />
       <div className="pointer-events-none absolute -right-20 -top-20 h-[300px] w-[300px] rounded-full border border-white/5" />
